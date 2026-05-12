@@ -1,0 +1,131 @@
+.build-container {
+
+    width: 82%;
+    margin-top: 10px;
+    border: 1px solid #f0c27b;
+    background-color: white;
+    padding-bottom: 25px;
+}
+
+/* Top Text */
+
+.top-text {
+
+    text-align: center;
+    font-size: 18px;
+    margin-top: 12px;
+    margin-bottom: 15px;
+}
+
+/* Table */
+
+.table-wrapper {
+
+    width: 48%;
+    margin: auto;
+}
+
+.custom-table {
+
+    border: 1px solid #d3d3d3;
+}
+
+.custom-table td {
+
+    border: 1px solid #d3d3d3;
+    vertical-align: middle;
+    height: 82px;
+}
+
+/* Image */
+
+.img-col {
+
+    width: 42%;
+    text-align: left;
+    padding-left: 18px;
+}
+
+.img-col img {
+
+    width: 75px;
+    height: 55px;
+    object-fit: cover;
+}
+
+/* Name */
+
+.name-col {
+
+    width: 38%;
+    font-size: 17px;
+    font-weight: 600;
+}
+
+.ingredient-name {
+
+    margin-right: 12px;
+}
+
+.ingredient-price {
+
+    font-weight: 700;
+}
+
+/* Checkbox */
+
+.check-col {
+
+    width: 20%;
+    font-size: 16px;
+}
+
+.add-text {
+
+    color: orange;
+    margin-left: 10px;
+    font-size: 18px;
+}
+
+/* Total */
+
+.total-text {
+
+    color: darkblue;
+    font-weight: 700;
+    margin-top: 10px;
+    margin-left: 22px;
+}
+
+/* Button */
+
+.build-btn {
+
+    background-color: black;
+    color: orange;
+    border: none;
+    padding: 10px 28px;
+    font-size: 20px;
+    font-weight: 600;
+    margin-top: 12px;
+}
+
+.build-btn:hover {
+
+    background-color: black;
+}
+
+/* Responsive */
+
+@media(max-width: 992px) {
+
+    .table-wrapper {
+
+        width: 95%;
+    }
+
+    .top-text {
+
+        padding: 0 10px;
+    }
+}

@@ -1,0 +1,93 @@
+<div class="container mt-4">
+
+    <h1 class="text-center mb-4">
+
+        Shopping Cart
+
+    </h1>
+
+    <div
+        class="card shadow p-3 mb-3"
+        *ngFor="let item of cartItems">
+
+        <div class="row align-items-center">
+
+            <div class="col-md-3">
+
+                <img
+                    [src]="item.image"
+                    width="150"
+                    height="120">
+
+            </div>
+
+            <div class="col-md-5">
+
+                <h3>
+
+                    {{ item.name }}
+
+                </h3>
+
+                <h4 class="text-primary">
+
+                    ₹ {{ item.price }}
+
+                </h4>
+
+                <h5>
+
+                    Quantity :
+                    {{ item.quantity }}
+
+                </h5>
+
+            </div>
+
+            <div class="col-md-4">
+
+                <button
+                    class="btn btn-success me-2"
+                    (click)="increaseQuantity(item)">
+
+                    +
+
+                </button>
+
+                <button
+                    class="btn btn-warning me-2"
+                    (click)="decreaseQuantity(item)">
+
+                    -
+
+                </button>
+
+                <button
+                    class="btn btn-danger me-2"
+                    (click)="deleteItem(item._id)">
+
+                    Delete
+
+                </button>
+
+                <button
+                    class="btn btn-primary">
+
+                    Buy
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <h2 class="text-end text-primary">
+
+        Grand Total :
+        ₹ {{ grandTotal }}
+
+    </h2>
+
+</div>

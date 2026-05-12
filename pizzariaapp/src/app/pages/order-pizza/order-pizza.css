@@ -1,0 +1,166 @@
+.main-container {
+
+    width: 82%;
+    border: 1px solid #f0c27b;
+    padding: 10px 15px 20px;
+    background-color: #fff;
+}
+
+/* Title */
+
+.page-title {
+
+    font-size: 34px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+/* Each Column */
+
+.pizza-column {
+
+    padding: 0;
+}
+
+/* Card */
+
+.pizza-card {
+
+    border: 1px solid #999;
+    min-height: 290px;
+    background-color: #f7f7f7;
+}
+
+/* Main Layout */
+
+.pizza-content {
+
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 18px;
+    gap: 18px;
+}
+
+/* Left Name Section */
+
+.pizza-name-section {
+
+    width: 22%;
+}
+
+.pizza-name {
+
+    font-size: 22px;
+    font-weight: 700;
+    line-height: 1.3;
+    margin-bottom: 10px;
+}
+
+/* Veg / Nonveg Box */
+
+.veg-box {
+
+    width: 20px;
+    height: 20px;
+    background-color: green;
+    margin-bottom: 35px;
+}
+
+.nonveg-box {
+
+    background-color: red;
+}
+
+/* Price */
+
+.pizza-price {
+
+    font-size: 20px;
+    font-weight: 700;
+}
+
+/* Details */
+
+.pizza-details {
+
+    width: 43%;
+}
+
+.pizza-description {
+
+    font-size: 15px;
+    line-height: 1.5;
+    margin-bottom: 12px;
+}
+
+.ingredients,
+.toppings {
+
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+.ingredients span,
+.toppings span {
+
+    font-weight: 700;
+}
+
+/* Image Section */
+
+.pizza-image-section {
+
+    width: 30%;
+    text-align: center;
+}
+
+.pizza-image-section img {
+
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border: 1px solid #ddd;
+}
+
+/* Button */
+
+.add-btn {
+
+    margin-top: 12px;
+    width: 105px;
+    font-size: 18px;
+    color: white;
+    background-color: #eda63a;
+    border: none;
+}
+
+.add-btn:hover {
+
+    background-color: #d99126;
+    color: white;
+}
+
+/* Responsive */
+
+@media(max-width: 992px) {
+
+    .pizza-content {
+
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .pizza-name-section,
+    .pizza-details,
+    .pizza-image-section {
+
+        width: 100%;
+    }
+
+    .veg-box {
+
+        margin: 10px auto 20px;
+    }
+}

@@ -1,0 +1,88 @@
+<div class="container-fluid build-container">
+
+    <p class="top-text">
+        Pizzeria now gives you options to build your own pizza.
+        Customize your pizza by choosing ingredients from the list given below
+    </p>
+
+    <div class="table-wrapper">
+
+        <table class="table custom-table">
+
+            <tbody>
+
+                <tr *ngFor="let ingredient of ingredients">
+
+                    <!-- Image -->
+
+                    <td class="img-col">
+
+                        <img
+                            [src]="ingredient.image"
+                            alt="ingredient">
+
+                    </td>
+
+                    <!-- Name -->
+
+                    <td class="name-col">
+
+                        <span class="ingredient-name">
+
+                            {{ ingredient.tname }}
+
+                        </span>
+
+                        <span class="ingredient-price">
+
+                            ₹{{ ingredient.price }}.00
+
+                        </span>
+
+                    </td>
+
+                    <!-- Checkbox -->
+
+                    <td class="check-col">
+
+                        <input
+                            type="checkbox"
+                            (change)="onIngredientChange($event, ingredient)">
+
+                        <span class="add-text">
+                            Add
+                        </span>
+
+                    </td>
+
+                </tr>
+
+            </tbody>
+
+        </table>
+
+        <!-- Total -->
+
+        <h2 class="total-text">
+
+            Total Cost : {{ totalPrice }}
+
+        </h2>
+
+        <!-- Button -->
+
+        <div class="text-center">
+
+            <button
+                class="build-btn"
+                (click)="addToCart()">
+
+                Build Ur Pizza
+
+            </button>
+
+        </div>
+
+    </div>
+
+</div>

@@ -1,0 +1,119 @@
+<div class="container-fluid mt-2 mb-3 main-container">
+
+    <div class="text-center mb-3">
+        <h2 class="page-title">
+            Order Pizza
+        </h2>
+    </div>
+
+    <!-- Loading -->
+
+    <div
+        *ngIf="loading"
+        class="text-center">
+
+        <h3>
+            Loading Pizzas...
+        </h3>
+
+    </div>
+
+    <!-- Error -->
+
+    <div
+        *ngIf="errorMessage"
+        class="alert alert-danger">
+
+        {{ errorMessage }}
+
+    </div>
+
+    <!-- Pizza List -->
+
+    <div class="row g-0">
+
+        <div
+            class="col-md-6 pizza-column"
+            *ngFor="let pizza of pizzas">
+
+            <div class="pizza-card">
+
+                <!-- Left Side -->
+
+                <div class="pizza-content">
+
+                    <!-- Name -->
+
+                    <div class="pizza-name-section">
+
+                        <h3 class="pizza-name">
+                            {{ pizza.name }}
+                        </h3>
+
+                        <div
+                            class="veg-box"
+                            [ngClass]="{
+                                'nonveg-box': pizza.category === 'nonveg'
+                            }">
+                        </div>
+
+                        <h4 class="pizza-price">
+                            ₹{{ pizza.price }}.00
+                        </h4>
+
+                    </div>
+
+                    <!-- Description -->
+
+                    <div class="pizza-details">
+
+                        <p class="pizza-description">
+                            {{ pizza.description }}
+                        </p>
+
+                        <p class="ingredients">
+                            <span>
+                                Ingredients :
+                            </span>
+
+                            {{ pizza.ingredients }}
+                        </p>
+
+                        <p class="toppings">
+
+                            <span>
+                                Toppings :
+                            </span>
+
+                            {{ pizza.topping.join(', ') }}
+
+                        </p>
+
+                    </div>
+
+                    <!-- Image -->
+
+                    <div class="pizza-image-section">
+
+                        <img
+                            [src]="pizza.image"
+                            alt="pizza">
+<button
+    class="btn btn-warning add-btn"
+    [routerLink]="['/build-pizza', pizza.id]">
+
+    Add to Cart
+
+</button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
